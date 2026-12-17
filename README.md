@@ -1,7 +1,7 @@
 <h1 align="center">Juan José Garzón Mejía</h1>
 <p align="center">
   <b>Backend & AI Developer</b> · Python · Java · LLM Agents · MLOps · QA Automation<br>
-  Systems Engineering @ Universidad de Antioquia · Medellín, Colombia 🇨🇴
+  Systems Engineering @ Universidad de Antioquia · Medellín, Colombia
 </p>
 
 <p align="center">
